@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB48C10A-DFB6-466A-B12F-8932B5FFD979}|SL\\SL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\sl\\controllers\\carritocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB48C10A-DFB6-466A-B12F-8932B5FFD979}|SL\\SL.csproj|solutionrelative:sl\\controllers\\carritocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1790EC-631B-47D8-93B3-34BB7D804521}|BL\\BL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\bl\\carrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1790EC-631B-47D8-93B3-34BB7D804521}|BL\\BL.csproj|solutionrelative:bl\\carrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\ml\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|solutionrelative:ml\\pago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\ml\\carrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|solutionrelative:ml\\carrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\ml\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|solutionrelative:ml\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\ml\\carritoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|solutionrelative:ml\\carritoitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5E9CB76-432A-4B5F-8F29-426CC69481CF}|DL\\DL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\dl\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5E9CB76-432A-4B5F-8F29-426CC69481CF}|DL\\DL.csproj|solutionrelative:dl\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB48C10A-DFB6-466A-B12F-8932B5FFD979}|SL\\SL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\sl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB48C10A-DFB6-466A-B12F-8932B5FFD979}|SL\\SL.csproj|solutionrelative:sl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB48C10A-DFB6-466A-B12F-8932B5FFD979}|SL\\SL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\sl\\controllers\\productoscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB48C10A-DFB6-466A-B12F-8932B5FFD979}|SL\\SL.csproj|solutionrelative:sl\\controllers\\productoscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1790EC-631B-47D8-93B3-34BB7D804521}|BL\\BL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\bl\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1790EC-631B-47D8-93B3-34BB7D804521}|BL\\BL.csproj|solutionrelative:bl\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1790EC-631B-47D8-93B3-34BB7D804521}|BL\\BL.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\bl\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1790EC-631B-47D8-93B3-34BB7D804521}|BL\\BL.csproj|solutionrelative:bl\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\ml\\ratingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|solutionrelative:ml\\ratingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|c:\\users\\pokeb\\onedrive\\escritorio\\bruno morales albavera\\productapi\\ml\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F767F935-0020-4235-9E5C-DA044757FD80}|ML\\ML.csproj|solutionrelative:ml\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CarritoController.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\SL\\Controllers\\CarritoController.cs",
+              "RelativeDocumentMoniker": "SL\\Controllers\\CarritoController.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\SL\\Controllers\\CarritoController.cs",
+              "RelativeToolTip": "SL\\Controllers\\CarritoController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwEgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:15:12.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Carrito.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\BL\\Carrito.cs",
+              "RelativeDocumentMoniker": "BL\\Carrito.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\BL\\Carrito.cs",
+              "RelativeToolTip": "BL\\Carrito.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAcwLgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:01:32.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pago.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\Pago.cs",
+              "RelativeDocumentMoniker": "ML\\Pago.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\Pago.cs",
+              "RelativeToolTip": "ML\\Pago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:00:21.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\SL\\Program.cs",
+              "RelativeDocumentMoniker": "SL\\Program.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\SL\\Program.cs",
+              "RelativeToolTip": "SL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:44:27.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductosController .cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\SL\\Controllers\\ProductosController .cs",
+              "RelativeDocumentMoniker": "SL\\Controllers\\ProductosController .cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\SL\\Controllers\\ProductosController .cs",
+              "RelativeToolTip": "SL\\Controllers\\ProductosController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:40:01.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\BL\\Categoria.cs",
+              "RelativeDocumentMoniker": "BL\\Categoria.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\BL\\Categoria.cs",
+              "RelativeToolTip": "BL\\Categoria.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwEsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:34:58.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CarritoItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\CarritoItemDTO.cs",
+              "RelativeDocumentMoniker": "ML\\CarritoItemDTO.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\CarritoItemDTO.cs",
+              "RelativeToolTip": "ML\\CarritoItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:01:13.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RatingDTO.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\RatingDTO.cs",
+              "RelativeDocumentMoniker": "ML\\RatingDTO.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\RatingDTO.cs",
+              "RelativeToolTip": "ML\\RatingDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:59:55.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "ML\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\ProductDTO.cs",
+              "RelativeToolTip": "ML\\ProductDTO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:58:49.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Carrito.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\Carrito.cs",
+              "RelativeDocumentMoniker": "ML\\Carrito.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\Carrito.cs",
+              "RelativeToolTip": "ML\\Carrito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:58:04.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\Producto.cs",
+              "RelativeDocumentMoniker": "ML\\Producto.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\ML\\Producto.cs",
+              "RelativeToolTip": "ML\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:56:57.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\DL\\Producto.cs",
+              "RelativeDocumentMoniker": "DL\\Producto.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\DL\\Producto.cs",
+              "RelativeToolTip": "DL\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:55:06.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\BL\\Producto.cs",
+              "RelativeDocumentMoniker": "BL\\Producto.cs",
+              "ToolTip": "C:\\Users\\pokeb\\OneDrive\\Escritorio\\Bruno Morales Albavera\\ProductAPI\\BL\\Producto.cs",
+              "RelativeToolTip": "BL\\Producto.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwGsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T19:54:59.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
